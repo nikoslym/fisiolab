@@ -105,6 +105,12 @@ export function HomePageTemplate({
             heading={content.reviewsHeading}
             content={content.reviews}
             reviewCount={settings?.googleReviewsCount}
+            previousLabel={
+              locale === "el" ? "Προηγούμενες αξιολογήσεις" : "Previous reviews"
+            }
+            nextLabel={
+              locale === "el" ? "Επόμενες αξιολογήσεις" : "Next reviews"
+            }
           />
         </Container>
       </Section>

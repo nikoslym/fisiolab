@@ -1,16 +1,20 @@
 import { Star } from "lucide-react";
 import type { ReviewSummary as ReviewSummaryContent } from "@/content/types";
+import { ReviewSlider } from "@/components/blocks/ReviewSlider";
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 
 export function ReviewSummary({
   heading,
   content,
   reviewCount,
+  previousLabel,
+  nextLabel,
 }: {
   heading: string;
   content: ReviewSummaryContent;
   reviewCount?: number;
+  previousLabel?: string;
+  nextLabel?: string;
 }) {
   return (
     <div className="mx-auto max-w-6xl">
@@ -41,37 +45,11 @@ export function ReviewSummary({
         </div>
       )}
 
-      {content.reviews.length > 0 && (
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-          {content.reviews.map((review, index) => (
-            <li
-              key={`${review.author}-${index}`}
-              className={cn(
-                "reveal-up relative overflow-hidden rounded-2xl border bg-white p-6 shadow-sm",
-                index % 2 === 1 && "sm:translate-y-4",
-              )}
-              style={{ animationDelay: `${index * 70}ms` }}
-            >
-              <span
-                aria-hidden="true"
-                className="text-brand-aqua/40 absolute -top-2 left-4 font-serif text-6xl leading-none"
-              >
-                “
-              </span>
-              <blockquote className="relative z-10 pt-4">
-                <p className="text-brand-blue-deep text-base leading-7 font-medium">
-                  {review.text}
-                </p>
-                <footer className="mt-4">
-                  <cite className="text-brand-blue-deep/70 not-italic text-sm font-semibold">
-                    {review.author}
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-          ))}
-        </ul>
-      )}
+      <ReviewSlider
+        reviews={content.reviews}
+        previousLabel={previousLabel}
+        nextLabel={nextLabel}
+      />
 
       {content.externalLink?.href && (
         <div className="mt-10 text-center">
