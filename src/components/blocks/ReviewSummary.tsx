@@ -41,11 +41,11 @@ export function ReviewSummary({
         </div>
       )}
 
-      {content.bullets.length > 0 && (
+      {content.reviews.length > 0 && (
         <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-          {content.bullets.map((item, index) => (
+          {content.reviews.map((review, index) => (
             <li
-              key={item}
+              key={`${review.author}-${index}`}
               className={cn(
                 "reveal-up relative overflow-hidden rounded-2xl border bg-white p-6 shadow-sm",
                 index % 2 === 1 && "sm:translate-y-4",
@@ -58,9 +58,16 @@ export function ReviewSummary({
               >
                 “
               </span>
-              <p className="text-brand-blue-deep relative z-10 pt-4 text-base leading-7 font-medium">
-                {item}
-              </p>
+              <blockquote className="relative z-10 pt-4">
+                <p className="text-brand-blue-deep text-base leading-7 font-medium">
+                  {review.text}
+                </p>
+                <footer className="mt-4">
+                  <cite className="text-brand-blue-deep/70 not-italic text-sm font-semibold">
+                    {review.author}
+                  </cite>
+                </footer>
+              </blockquote>
             </li>
           ))}
         </ul>

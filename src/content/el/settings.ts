@@ -23,7 +23,7 @@ export const siteSettings: SiteSettings = {
     { days: "Παρασκευή", hours: "09.00-13.00" },
   ],
   eopyyAffiliated: true,
-  googleReviewsCount: 130,
+  googleReviewsCount: 144,
   primaryCta: {
     label: "Κλείστε αξιολόγηση",
     href: "/epikoinonia",
@@ -50,7 +50,7 @@ export const footer: Footer = {
 /** Brief 1 §4 trust bar (hardcoded value per Decision 7). */
 export const trustBar: TrustBar = {
   items: [
-    "130+ Google Reviews",
+    "144+ Google Reviews",
     "Επιστημονική αξιολόγηση",
     "Προηγμένος εξοπλισμός",
     "Στο κέντρο του Ρεθύμνου",
@@ -58,17 +58,29 @@ export const trustBar: TrustBar = {
   ],
 };
 
-/** Brief 1 §7 review summary bullets. */
+/** Real Google Business Profile reviews (selected from current GBP). */
 export const reviewSummary: ReviewSummary = {
-  bullets: [
-    "Εξατομικευμένη προσέγγιση και ουσιαστική αξιολόγηση",
-    "Άμεση ανακούφιση και καθοδήγηση με σαφές θεραπευτικό πλάνο",
-    "Σύγχρονος, καθαρός και προσεγμένος χώρος",
-    "Επαγγελματισμός, συνέπεια και ανθρώπινη επικοινωνία",
+  reviews: [
+    {
+      author: "Καλλιόπη Πελεκανάκη",
+      text: "Άριστοι Επαγγελματίες τόσο ο κ. Νίκος όσο και η Βικτώρια! Από τις πρώτες συνεδρίες, υιοθετήθηκε μια ανθρώπινη προσέγγιση, που προσιδίαζε στις ανάγκες μου, δίνοντας έμφαση τόσο στη βελτίωση της λειτουργικότητας μου όσο και στην κατανόηση του προβλήματος που αντιμετώπιζα. Ο χώρος είναι άρτια διαμορφωμένος, καλύπτοντας ένα ευρύ φάσμα θεραπειών. Σας ευχαριστώ!",
+    },
+    {
+      author: "DIMITRIOS GIORANIDIS",
+      text: "Απο την πρώτη κιόλας συνεδρία η αξιολόγηση ήταν λεπτομερής και το πρόγραμμα αποκατάστασης ήταν αποτελεσματικό. Ο χώρος είναι σύγχρονος, άριστα οργανωμενος και πεντακάθαρος, δημιουργώντας ένα ευχάριστο και ασφαλές περιβάλλον! Συνιστώ ανεπιφύλακτα το FisioLab σε όποιον αναζητά σύγχρονες και άμεσα αποτελεσματικες θεραπείες!",
+    },
+    {
+      author: "ELENH VOULOUMPASAKH",
+      text: "Από την πρώτη στιγμή ένιωσα ότι βρίσκομαι στα σωστά χέρια. Επαγγελματισμός, γνώση, εξατομικευμένη προσέγγιση και πραγματικό ενδιαφέρον για τον ασθενή. Ξεχώρισα ιδιαίτερα το Clinical Pilates, το οποίο γίνεται με σωστή καθοδήγηση και προσαρμόζεται στις ανάγκες και στις δυνατότητες του κάθε ατόμου.",
+    },
+    {
+      author: "Manousos Vardakis",
+      text: "Επισκέφθηκα το fisiolab για αποκατάσταση μετά από σπάσιμο στο καρπό. Φοβερός χώρος, πεντακάθαρος με υπερσύγχρονο εξοπλισμό! Η αποκατάσταση ήταν ταχύτατη, κάθε συνεδρία έφευγα αισθητά πολύ καλύτερα! Εξαιρετικοί επαγγελματίες — αν χρειαστεί θα τους επισκεφθώ σίγουρα!",
+    },
   ],
   externalLink: {
     label: "Δείτε τις αξιολογήσεις στο Google",
-    // Google Search reviews panel (not the business profile share link).
-    href: "https://www.google.com/search?q=fisiolab&si=APenkKnzv9m99ToiohAuzpadUwbOz34nZJ3j2Ukmo5XOUYWAppVTc7-QhL3GmxrX-iY4UQCtRhyjYqfr6RWs3nYL2SxU7Lmt0Ghlu0x-P--Vv3nfuIQvMF8%3D&uds=AJ5uw1-CsN_VmOWvV4nQCD6b3IOKz_GIrudMQ3L0t3Rtl7xUQS2QR1EzHKaXHJR4ly0MMI9VcSbrfLFSfJInEIm1STPdljFppIRHvbZQ6wZ-_ZcgTvQKQcQ#sv=CAESzQEKuQEStgEKd0FKaVQ0dEtocDk3LUlWd29sSVJXQjllYWpGaGl5YllvQ3hlV0pLODdFMk1WNmlBU0RyWExWV0k1UVZEa1NFeDdrbGdMM3VKMHpyS0tGTXNlOHZoU3F6clZvSXNkYzJGdnM2d184MDVlSzZYY0NzeG43cTdLYU9NEhdEaHFoYW9lSUhNVzZpLWdQN1otbDZBVRoiQURzcjlmUkR0ZkQ3OTk1c2o3MkxiVTR5dkZZZnBldEZHURIEODA1MRoBMyoAMAA4AUAAGAAgr5XXjAI6AEoCEAE",
+    // Google Business Profile reviews (customer-facing listing).
+    href: "https://business.google.com/v/_/0823933079565434208/6224/_#reviews",
   },
 };

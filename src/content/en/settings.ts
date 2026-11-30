@@ -25,7 +25,7 @@ export const siteSettings: SiteSettings = {
     { days: "Friday", hours: "09.00-13.00" },
   ],
   eopyyAffiliated: true,
-  googleReviewsCount: 130,
+  googleReviewsCount: 144,
   primaryCta: {
     label: "Book an Assessment",
     href: "/contact",
@@ -53,20 +53,32 @@ export const footer: Footer = {
  * Full Greek trust bar is not translated at launch (Decision 6).
  */
 export const trustBar: TrustBar = {
-  items: ["130+ Google Reviews", "Contracted with EOPYY"],
+  items: ["144+ Google Reviews", "Contracted with EOPYY"],
 };
 
-/** English rendering of the Greek homepage review summary. */
+/** English rendering of selected Google Business Profile reviews. */
 export const reviewSummary: ReviewSummary = {
-  bullets: [
-    "A personal approach and a thorough assessment",
-    "Prompt relief and guidance with a clear treatment plan",
-    "A modern, clean, and carefully kept space",
-    "Professionalism, consistency, and human communication",
+  reviews: [
+    {
+      author: "Kalliopi Pelekanaki",
+      text: "Excellent professionals — both Mr. Nikos and Victoria! From the first sessions they took a human approach tailored to my needs, focusing on improving my function and understanding the problem I was facing. The space is thoughtfully designed and covers a wide range of treatments. Thank you!",
+    },
+    {
+      author: "DIMITRIOS GIORANIDIS",
+      text: "From the very first session the assessment was detailed and the rehab plan was effective. The space is modern, excellently organised and spotless, creating a pleasant and safe environment! I wholeheartedly recommend FisioLab to anyone looking for modern, fast-acting treatments!",
+    },
+    {
+      author: "ELENH VOULOUMPASAKH",
+      text: "From the first moment I felt I was in the right hands. Professionalism, knowledge, a personalised approach and genuine care for the patient. I especially valued Clinical Pilates, which is guided carefully and adapted to each person's needs and abilities.",
+    },
+    {
+      author: "Manousos Vardakis",
+      text: "I visited Fisiolab for rehab after a broken wrist. Fantastic space — spotless with state-of-the-art equipment! Recovery was rapid; after every session I left feeling noticeably better. Outstanding professionals — if I ever need them again, I'll definitely be back!",
+    },
   ],
   externalLink: {
     label: "See reviews on Google",
-    // Google Search reviews panel (not the business profile share link).
-    href: "https://www.google.com/search?q=fisiolab&si=APenkKnzv9m99ToiohAuzpadUwbOz34nZJ3j2Ukmo5XOUYWAppVTc7-QhL3GmxrX-iY4UQCtRhyjYqfr6RWs3nYL2SxU7Lmt0Ghlu0x-P--Vv3nfuIQvMF8%3D&uds=AJ5uw1-CsN_VmOWvV4nQCD6b3IOKz_GIrudMQ3L0t3Rtl7xUQS2QR1EzHKaXHJR4ly0MMI9VcSbrfLFSfJInEIm1STPdljFppIRHvbZQ6wZ-_ZcgTvQKQcQ#sv=CAESzQEKuQEStgEKd0FKaVQ0dEtocDk3LUlWd29sSVJXQjllYWpGaGl5YllvQ3hlV0pLODdFMk1WNmlBU0RyWExWV0k1UVZEa1NFeDdrbGdMM3VKMHpyS0tGTXNlOHZoU3F6clZvSXNkYzJGdnM2d184MDVlSzZYY0NzeG43cTdLYU9NEhdEaHFoYW9lSUhNVzZpLWdQN1otbDZBVRoiQURzcjlmUkR0ZkQ3OTk1c2o3MkxiVTR5dkZZZnBldEZHURIEODA1MRoBMyoAMAA4AUAAGAAgr5XXjAI6AEoCEAE",
+    // Google Business Profile reviews (customer-facing listing).
+    href: "https://business.google.com/v/_/0823933079565434208/6224/_#reviews",
   },
 };

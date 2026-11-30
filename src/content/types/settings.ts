@@ -50,8 +50,14 @@ export interface TrustBar {
   items: string[];
 }
 
+/** A single Google review quote shown on the homepage. */
+export interface ReviewQuote {
+  author: string;
+  text: string;
+}
+
 /** Homepage review/social-proof summary. */
 export interface ReviewSummary {
-  bullets: string[];
+  reviews: ReviewQuote[];
   externalLink?: Cta;
 }

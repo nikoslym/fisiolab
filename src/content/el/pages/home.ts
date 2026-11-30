@@ -5,7 +5,7 @@ import { serviceCards } from "@/content/el/cards";
 /**
  * Greek homepage.
  * Backup text restored where sections exist; Brief 1 authorized replacements kept
- * for hero, intro, trust bar, first-assessment list, review bullets, and SEO.
+ * for hero, intro, trust bar, first-assessment list, reviews, and SEO.
  */
 export const homeContent: HomeContent = {
   hero: {
