@@ -166,6 +166,7 @@ export const rehabProgram: RehabProgram = {
       text: "The right approach starts with understanding the body. Through the assessment, we decide whether the program will be applied on the Mat, Reformer, Tower, or a combination of them.",
     },
   ],
+  faqTitle: "Frequently asked questions",
   faq: [
     {
       question: "Is it only done on the Reformer?",

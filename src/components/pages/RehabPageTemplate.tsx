@@ -70,6 +70,17 @@ export function RehabPageTemplate({
       {content.faq && content.faq.length > 0 && (
         <Section className="bg-muted">
           <Container>
+            {content.faqTitle && (
+              <div className="mx-auto mb-10 max-w-4xl">
+                <div
+                  aria-hidden="true"
+                  className="bg-brand-aqua mb-4 h-1.5 w-12 rounded-full"
+                />
+                <h2 className="text-3xl font-bold sm:text-4xl">
+                  {content.faqTitle}
+                </h2>
+              </div>
+            )}
             <FAQ items={content.faq} />
             <JsonLd data={faqJsonLd(content.faq)} />
           </Container>

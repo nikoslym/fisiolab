@@ -6,6 +6,7 @@ export interface RehabProgram {
   title: string;
   hero?: RehabHero;
   body: RichText;
+  faqTitle?: string;
   faq?: FaqItem[];
   relatedSlugs?: string[];
   cta?: Cta;
